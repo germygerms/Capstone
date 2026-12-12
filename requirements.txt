@@ -8,3 +8,4 @@ imbalanced-learn
 scikit-learn
 ipython
 jupyter-server-proxy
+jupyterlab
